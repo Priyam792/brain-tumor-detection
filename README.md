@@ -86,8 +86,6 @@ The classifier is a custom Convolutional Neural Network trained on labeled brain
 
 Full architecture details, training curves, and evaluation metrics are available in `notebooks/01_brain_tumor_cnn.ipynb`.
 
-> 💡 **Tip:** Add your actual accuracy / precision / recall / F1 numbers and a confusion matrix image here once available, e.g.:
->
 > | Metric | Score |
 > |--------|-------|
 > | Accuracy | 84.22% |
